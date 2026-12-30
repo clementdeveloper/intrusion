@@ -54,11 +54,11 @@ h3 { font: 600 30px/1.1 Barlow, "Arial Narrow", sans-serif; }
 .set .tv { width: 34%; position: absolute; right: -4%; bottom: -9%; padding: 1.5% 1.5% 2.2%; background: #1d1713; border-radius: 10px; }
 .set .tv img { aspect-ratio: 4 / 3; border-radius: 7px; }
 .names { list-style: none; padding: 0; }
-.names button { all: unset; display: block; width: 100%; padding: 5px 0; cursor: pointer; font: 400 clamp(27px, 2.8vw, 42px)/1.12 Anton, Impact, sans-serif; color: #5f688a; }
+.names button { all: unset; display: block; width: 100%; padding: 2px 0; cursor: pointer; font: 400 clamp(22px, 2vw, 31px)/1.12 Anton, Impact, sans-serif; color: #5f688a; }
 .names button:hover { color: var(--moon); }
 .names button:focus-visible { outline: 3px solid #f2e24b; }
 .names [aria-expanded=true] { color: #f2e24b; }
-.names p { padding: 2px 0 16px; max-width: 25em; }
+.names p { padding: 2px 0 10px; max-width: 25em; }
 .names p[hidden] { display: none; }
 
 .morning { background: var(--sky); color: var(--ink); padding: 14vh var(--edge) 13vh; }
