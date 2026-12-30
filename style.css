@@ -72,6 +72,8 @@ h3 { font: 600 30px/1.1 Barlow, "Arial Narrow", sans-serif; }
 .jobs div:nth-child(2) { grid-column: 8 / 13; margin-top: 120px; }
 .jobs div:nth-child(3) { grid-column: 2 / 7; }
 .jobs div:nth-child(4) { grid-column: 7 / 13; margin-top: 56px; }
+.jobs div:nth-child(5) { grid-column: 1 / 8; }
+.jobs .closet { grid-column: 8 / 13; align-self: center; }
 .jobs div:nth-child(1) img { margin-left: calc(var(--edge) * -1); width: calc(100% + var(--edge)); max-width: none; }
 
 .guide { background: #d8dccf; color: #221d18; padding: 13vh var(--edge); display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.5fr); gap: 40px 72px; }
