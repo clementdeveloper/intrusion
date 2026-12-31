@@ -23,13 +23,13 @@ const photo = document.querySelector(".set .photo");
 const screen = document.querySelector(".set .tv img");
 const names = document.querySelectorAll(".names button");
 
-names.forEach((button, channel) => button.addEventListener("click", () => {
+names.forEach(button => button.addEventListener("click", () => {
   names.forEach(other => {
     other.setAttribute("aria-expanded", other === button);
     other.nextElementSibling.hidden = other !== button;
   });
-  photo.src = `img/monster${channel}.webp`;
+  photo.src = `img/monster${button.dataset.channel}.webp`;
   photo.alt = button.dataset.photo;
-  screen.src = `img/tv${channel}.webp`;
+  screen.src = `img/tv${button.dataset.channel}.webp`;
   screen.alt = `TV warning for ${button.textContent}`;
 }));
